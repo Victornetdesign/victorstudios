@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — VictorStudios</title>
+<meta name="description" content="Book a photo or film project with VictorStudios. Based in Malta, available worldwide.">
+<meta property="og:image" content="assets/img/og.jpg">
+<link rel="icon" href="assets/img/brand/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="VictorStudios home">
+    <img src="assets/img/brand/logo-240.png" alt="">
+    <span><b>VictorStudios</b><small>Photo · Film · Malta</small></span>
+  </a>
+  <button class="menu-btn" aria-expanded="false">Menu +</button>
+  <nav class="nav">
+    <a href="work.html">Work</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <span class="label">Contact · The next project</span>
+    <h1 class="display">
+      <span class="line-mask"><span>Your idea.</span></span>
+      <span class="line-mask"><span>Our next <em>film.</em></span></span>
+    </h1>
+    <p class="lede">Tell me about your project and I'll reply within 48 hours with ideas and availability.</p>
+  </section>
+
+  <section class="section contact">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div><span class="label">Email</span><br><br><a class="big" href="mailto:hello@victorstudios.com">hello@victorstudios.com</a></div>
+        <div><span class="label">Instagram</span><br><br><a class="big" href="https://www.instagram.com/victorstudioshd/" target="_blank" rel="noopener">@victorstudioshd ↗</a></div>
+        <div><span class="label">TikTok</span><br><br><a class="big" href="https://www.tiktok.com/@victorstudioshd" target="_blank" rel="noopener">@victorstudioshd ↗</a></div>
+        <div><span class="label">Location</span><br><br><p>Based in Malta.<br>Available for projects worldwide.</p></div>
+      </div>
+
+      <form class="form" id="contact-form" novalidate>
+        <div class="field"><label for="f-name">Full name *</label><input id="f-name" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="f-brand">Brand or company</label><input id="f-brand" name="brand" autocomplete="organization"></div>
+        <div class="field"><label for="f-email">Email address *</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="f-type">Project type *</label>
+          <select id="f-type" name="type" required>
+            <option value="">Select</option>
+            <option>Portrait / personal branding</option>
+            <option>Fashion / editorial</option>
+            <option>Film / reels</option>
+            <option>Graduation / milestone</option>
+            <option>Corporate / headshots</option>
+            <option>Event</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-when">Date &amp; location</label><input id="f-when" name="when" placeholder="e.g. March, Valletta"></div>
+        <div class="field"><label for="f-budget">Budget</label>
+          <select id="f-budget" name="budget">
+            <option value="">Select</option>
+            <option>Under €300</option>
+            <option>€300 – €800</option>
+            <option>€800 – €1,500</option>
+            <option>€1,500+</option>
+            <option>To discuss</option>
+          </select>
+        </div>
+        <div class="field full"><label for="f-msg">Tell me about your project *</label><textarea id="f-msg" name="message" required placeholder="Your goals, the look you love, where the images will be used…"></textarea></div>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="consent"><input type="checkbox" required> I agree that my details are used only to reply to this enquiry.</label>
+        <button class="btn solid" type="submit">Send my enquiry <span class="arr">↗</span></button>
+        <p class="form-note" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="foot-big">Victor<em>Studios</em></div>
+  <div class="foot-row">
+    <span>Based in Malta · Available worldwide</span>
+    <div class="foot-links">
+      <a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      <a href="https://www.instagram.com/victorstudioshd/" target="_blank" rel="noopener">Instagram ↗</a>
+      <a href="https://www.tiktok.com/@victorstudioshd" target="_blank" rel="noopener">TikTok ↗</a>
+    </div>
+    <span>© <span class="year"></span> VictorStudios®</span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js?v=2"></script>
+</body>
+</html>
